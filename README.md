@@ -105,10 +105,10 @@ http://localhost:8501
 
 Visualize crowd metrics and get early warnings in real-time.
 
-Tech Stack 
+Tech Stack: 
 
-- **Language:** Python 3.10  
-- **Web App / Dashboard:** Streamlit  
-- **Libraries:** NumPy, Pandas, PyTorch, OpenCV  
-- **Models:** Physics-informed neural networks (LSTM forecaster)  
-- **Data:** CCTV videos, synthetic training data
+- Language: Python 3.10  
+- Web App / Dashboard: Streamlit  
+- Libraries: NumPy, Pandas, PyTorch, OpenCV  
+- Models: Physics-informed neural networks (LSTM forecaster)  
+- Data: CCTV videos, synthetic training data
